@@ -1,8 +1,36 @@
 # Automated Plant Pot Engineering
 
-A low-cost, engineering-first autonomous plant watering system built around an ESP32.
+**The design notebook behind a self-watering plant pot.** It records how each decision is
+made: what the pot must do, the sums, the parts, and how it will be tested.
 
-This repository is the project's engineering source of truth. The objective is not to copy a generic Arduino plant-watering tutorial, but to work from requirements and assumptions through component selection, experiments, calculations, prototypes, validation, failure analysis, and iterative improvement.
+> **Looking for the build itself?** The working code, parts list and a picture of how it
+> works are in [automated-plant-pot](https://github.com/Islamtahsinul/automated-plant-pot).
+> This repository is the engineering paperwork behind it. Some choices here (for example
+> the pump voltage) are still being decided by experiment, so they may differ from the
+> current prototype.
+
+## What's in here?
+
+| Folder | What it holds, in plain words |
+|---|---|
+| [`requirements/`](requirements/requirements.md) | What the pot must do, and how each point will be checked |
+| [`schematics/`](schematics/system-architecture.md) | How the parts connect, as a simple block diagram |
+| [`bom/`](bom/bom-v1.md) | The parts list ("bill of materials") and target costs |
+| [`calculations/`](calculations/v1-calculations.md) | The sums: pump flow, power and how much water to give |
+| [`experiments/`](experiments/experiment-plan.md) | Small tests to run before buying the final parts |
+| [`testing/`](testing/test-plan.md) | The final checks against each requirement |
+
+The other folders (`cad/`, `photos/`, `prototypes/` and so on) are placeholders that fill up
+as the build progresses.
+
+---
+
+## Engineering approach
+
+This repository is the project's engineering source of truth. The objective is not to copy a
+generic Arduino plant-watering tutorial, but to work from requirements and assumptions through
+component selection, experiments, calculations, prototypes, validation, failure analysis, and
+iterative improvement.
 
 ## Project Goal
 
@@ -172,4 +200,4 @@ Project infrastructure is established and the research has now been translated i
 
 ## License
 
-To be decided when the project reaches a stable reusable release.
+[MIT](LICENSE)
